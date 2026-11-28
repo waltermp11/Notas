@@ -8,31 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "9dd5666c0323e5f4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Walter Notes/NOTAS_WALTER/PERSONAL/IGLESIA/MVE REUNIONES/REUNIONES DE DIRECTORES DE MVE.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "REUNIONES DE DIRECTORES DE MVE"
-            }
-          },
-          {
             "id": "e15671f135e6ef81",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "NOTAS_WALTER/INGLES/SONGS.md",
+                "file": "Walter Notes/NOTAS_WALTER/US ( LIVING)/CONDUCCION/ESTUDIO DEL EXAMEN DE CONDUCCION.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "SONGS"
+              "title": "ESTUDIO DEL EXAMEN DE CONDUCCION"
             }
           },
           {
@@ -48,8 +34,37 @@
               "icon": "lucide-archive",
               "title": "All properties"
             }
+          },
+          {
+            "id": "79e5b7d8ed61a369",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Walter Notes/NOTAS_WALTER/US ( LIVING)/CONDUCCION/ESTUDIO DEL EXAMEN DE CONDUCCION.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ESTUDIO DEL EXAMEN DE CONDUCCION"
+            }
+          },
+          {
+            "id": "93cb06b94549979b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Walter Notes/NOTAS_WALTER/PERSONAL/CONCENTRACION/METODO DE LAS 5 R.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "METODO DE LAS 5 R"
+            }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -83,11 +98,11 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
-                "matchingCase": true,
-                "explainSearch": false,
+                "query": "VEHICULO",
+                "matchingCase": false,
+                "explainSearch": true,
                 "collapseAll": true,
-                "extraContext": false,
+                "extraContext": true,
                 "sortOrder": "alphabetical"
               },
               "icon": "lucide-search",
@@ -108,7 +123,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 336.09000396728516
+    "width": 241.5
   },
   "right": {
     "id": "75ef702d8a032a5b",
@@ -142,7 +157,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Walter Notes/NOTAS_WALTER/PERSONAL/IGLESIA/MVE REUNIONES/REUNIONES DE DIRECTORES DE MVE.md",
+                "file": "Walter Notes/NOTAS_WALTER/PERSONAL/IGLESIA/MVE REUNIONES/Untitled.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -186,8 +201,8 @@
             "state": {
               "type": "calendar",
               "state": {},
-              "icon": "calendar-with-checkmark",
-              "title": "Calendar"
+              "icon": "lucide-ghost",
+              "title": "calendar"
             }
           },
           {
@@ -196,21 +211,32 @@
             "state": {
               "type": "advanced-tables-toolbar",
               "state": {},
-              "icon": "spreadsheet",
-              "title": "Advanced Tables"
+              "icon": "lucide-ghost",
+              "title": "advanced-tables-toolbar"
+            }
+          },
+          {
+            "id": "13544993f0b64348",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 6
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
-      "css-editor:Open CSS editor quick switcher": false,
-      "table-editor-obsidian:Advanced Tables Toolbar": false,
+      "obsidian-kanban:Create new board": false,
+      "omnisearch:Omnisearch": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -218,37 +244,49 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
+      "css-editor:Open CSS editor quick switcher": false,
+      "table-editor-obsidian:Advanced Tables Toolbar": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "9dd5666c0323e5f4",
+  "active": "abb14572d47017b0",
   "lastOpenFiles": [
+    "Walter Notes/NOTAS_WALTER/PERSONAL/IGLESIA/MVE REUNIONES/REUNIONES DE  MVE Y MVI.md",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/IGLESIA/REUNIONES FAMILIARES/REUNIONES MVE.md",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/IGLESIA/DEVOCIONAL/PERSONAL.md",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/IGLESIA/DEVOCIONAL/Devocional Familiar.md",
+    "Walter Notes/NOTAS_WALTER/US ( LIVING)/CONDUCCION/ESTUDIO DEL EXAMEN DE CONDUCCION.md",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/MURAL MENTAL.md",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/CONCENTRACION/METODO DE LAS 5 R.md",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/CONCENTRACION",
+    "imagenes/Pasted image 20261116140048.png",
+    "imagenes",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/IGLESIA/MVE REUNIONES/Untitled.md",
+    "Walter Notes/NOTAS_WALTER/US ( LIVING)/CONDUCCION",
+    "Walter Notes/NOTAS_WALTER/US ( LIVING)",
+    "Walter Notes/NOTAS_WALTER/Untitled",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/IGLESIA/MVE REUNIONES/VENTAS.md",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/IGLESIA/MVE REUNIONES/REUNIONES MVE 1.md",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/IGLESIA/MVE REUNIONES/REUNIONES MVE.md",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/IGLESIA/MVE REUNIONES/REUNIONES DE DIRECTORES DE MVE.md",
+    "Walter Notes/NOTAS_WALTER/INGLES/A1/A1 - KNOWLEDGE.md",
+    "Walter Notes/NOTAS_WALTER/INGLES/GUIA DE ESTUDIO.md",
+    "Walter Notes/NOTAS_WALTER/INGLES/SONGS.md",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/TRAMITES/VISA  FIANCE.md",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/TRAMITES/EPS -- AFILIACION SEGURO.md",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/TRAMITES/amazon.md",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/TRAMITES/US TRAMITES OBSERVACIONES.md",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/TRAMITES",
+    "Walter Notes/NOTAS_WALTER/PERSONAL/ESTUDIO PERSONAL.md",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/PROYECTO INDIVIDUAL/PROYECTO INDIVIDUAL.md",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/PROYECTO INDIVIDUAL/explicacion codigo ToDo.md",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/PRESENTACION 2/presentacion 3.md",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/PRESENTACION 2/PREPARACION PARA PRESENTACION 2 - MUNDO LAPTOP 💻.md",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/BASES DE DATOS/BASE DE DATOS.md",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVA/SPRINGBOOT/SpringBoot.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVA/SPRINGBOOT/RELACIONES EN JAVA SPRINGBOOT.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVA/SPRINGBOOT/MODELO VISTA CONTROLADOR.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVA/SPRINGBOOT/JPA.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVA/SPRINGBOOT/DTOs.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVA/SPRINGBOOT/Citas Veterinarios.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/IA - INTELIGENCIA ARTIFICIAL/PROYECTO CON IA/PROYECTO IA.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/BASES DE DATOS/TALLERES/Taller.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/BASES DE DATOS/TALLERES/Taller 4 - Joins.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/BASES DE DATOS/NO RELACIONALES/BASES DE DATOS NO RELACIONALES.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/SWAGGER/SWAGGER.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/Untitled.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/TAREAS PENDIENTES Y OBSERVACIONES DE MUNDO LAPTOP.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/TAREA 13.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/TAREA 12.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/TAREA 11.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/Proyecto integrador.md",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/PROYECTO INDIVIDUAL",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/PRESENTACION 2",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/Criterios a tener en cuenta.md",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR/BASES DE DATOS",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVASCRIPT/Pasted image 20260722105503.png",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVASCRIPT/Pasted image 20260722104647.png",
@@ -258,19 +296,9 @@
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVASCRIPT/Pasted image 20260722102517.png",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVASCRIPT/Pasted image 20260722102236.png",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVASCRIPT/Pasted image 20260722101945.png",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVASCRIPT/javascript.md",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVA/SPRINGBOOT",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVA/PRUEBAS UNITARIAS -TESTING JAVA.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVA/JWT.md",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/IA - INTELIGENCIA ARTIFICIAL/PROYECTO CON IA",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/BASES DE DATOS/TALLERES",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/BASES DE DATOS/NO RELACIONALES",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/UX-UI/Pasted image 20260724112412.png",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/UX-UI/Pasted image 20260724110636.png",
     "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/imagenes/Untitled.canvas",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/SWAGGER",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/PROYECTO INTEGRADOR",
-    "Walter Notes/NOTAS_WALTER 1/PROGRAMACION/BOOTCAMP/JAVASCRIPT",
     "Untitled 2.canvas",
     "Untitled.canvas",
     "Untitled 1.canvas",

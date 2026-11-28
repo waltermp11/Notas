@@ -1,0 +1,55 @@
+{
+  "styles": {
+    "Walter Notes/NOTAS_WALTER/INGLES": {
+      "backgroundColor": "#479ef0",
+      "textColor": "#f5f4f4"
+    },
+    "Walter Notes/NOTAS_WALTER/ESTUDIO PERSONAL": {
+      "backgroundColor": "#f05e2d",
+      "textColor": "#f7f3f3"
+    },
+    "Walter Notes/NOTAS_WALTER/PERSONAL": {
+      "backgroundColor": "#247b60",
+      "textColor": "#ffffff"
+    },
+    "Walter Notes/NOTAS_WALTER/PROGRAMACION": {
+      "backgroundColor": "#fff700"
+    },
+    "Walter Notes/NOTAS_WALTER/SALESFORCE": {
+      "backgroundColor": "#ff99ec"
+    },
+    "Walter Notes/NOTAS_WALTER/PERSONAL/TRAMITES": {
+      "backgroundColor": "#f60909",
+      "textColor": "#f7f3f3"
+    },
+    "Walter Notes/NOTAS_WALTER/INGLES/A1": {
+      "backgroundColor": "#f02828",
+      "textColor": "#ffffff"
+    },
+    "Walter Notes/NOTAS_WALTER": {
+      "textColor": "#6c4747",
+      "backgroundColor": "#8fcc99"
+    },
+    "Walter Notes/NOTAS_WALTER/US": {
+      "backgroundColor": "#060eea",
+      "textColor": "#f6efef"
+    },
+    "Walter Notes/NOTAS_WALTER/US ( LIVING)": {
+      "backgroundColor": "#1e00ff",
+      "textColor": "#e3d4d4"
+    },
+    "Walter Notes/NOTAS_WALTER/PERSONAL/IGLESIA": {
+      "backgroundColor": "#4d6050",
+      "textColor": "#f5f5f5"
+    },
+    "Walter Notes/NOTAS_WALTER/PERSONAL/CONCENTRACION": {
+      "backgroundColor": "#9a4242",
+      "textColor": "#f5f5f5"
+    },
+    "Walter Notes/NOTAS_WALTER/PERSONAL/LEGADO": {
+      "backgroundColor": "#c6e166"
+    }
+  },
+  "presets": {},
+  "presetOrder": []
+}

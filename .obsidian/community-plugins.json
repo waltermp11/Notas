@@ -9,5 +9,11 @@
   "editing-toolbar",
   "obsidian-excalidraw-plugin",
   "calendar",
-  "obsidian-git"
+  "obsidian-git",
+  "obsidian-kanban",
+  "obsidian-icon-folder",
+  "omnisearch",
+  "obsidian-quiet-outline",
+  "obsidian-tasks-plugin",
+  "color-folders-files"
 ]

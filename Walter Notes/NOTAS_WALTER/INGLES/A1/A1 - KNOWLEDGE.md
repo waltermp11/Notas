@@ -235,7 +235,7 @@ In English language We have two articles
 - <mark style="background: #BBFABBA6;">defined</mark> [[#|]]
 - <mark style="background: #FFB8EBA6;">undefined</mark> [[#UNDEFINED]]
 
-Let's get started with they <mark style="background: #BBFABBA6;">DEFINED</mark> articles
+Let's get started with they <mark style="background: #BBFABBA6;">UNDEFINED</mark> articles
 
 
 
